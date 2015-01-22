@@ -6,4 +6,14 @@ Page to store ideas that we want to implement for the project
 
 3. transitions between boards will look and feel a lot like candy crush
 
-Aspect
+
+Technologies Used
+React.js
+Angular.js
+Express.js
+Node.js
+MongoDB
+
+Team roles
+Front-End (Integration and Graphics): Adrian and Philip
+Game Logic: Pranay and Alex
