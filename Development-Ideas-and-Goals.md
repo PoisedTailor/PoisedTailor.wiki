@@ -1,0 +1,1 @@
+Page to store ideas that we want to implement for the project
