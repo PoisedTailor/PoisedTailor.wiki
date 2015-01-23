@@ -8,11 +8,11 @@ Page to store ideas that we want to implement for the project
 
 
 ### Technologies Used  
-React.js
-Angular.js
-Express.js
-Node.js
-MongoDB
+React.js  
+Angular.js  
+Express.js  
+Node.js  
+MongoDB  
 
 ### Team roles  
 Front-End (Integration and Graphics): Adrian and Philip  
