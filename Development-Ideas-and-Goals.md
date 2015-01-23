@@ -17,3 +17,10 @@ MongoDB
 ### Team roles  
 Front-End (Integration and Graphics): Adrian and Philip  
 Game Logic: Pranay and Alex
+
+### Status Updates
+Friday, Jan 23  
+Front-End  
+Worked with React, spent time figuring out how to render page with React. Set up different software, worked with ng-React, set up environment. Plan to set up continuous deployment with Azure  
+Game-Logic  
+Built out most of game logic, plan to be finished or almost finished by lunchtime. All logic is contained in one file, functions will be called to get state of the board.  Can create the board, set board, calculate for in-bounds.
