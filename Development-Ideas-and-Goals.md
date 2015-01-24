@@ -46,8 +46,12 @@ Game Logic
 * Timer
 * To Win: Score x number of points within y amount of time
 
-### Solo Week Expectations
-
+### Solo Week Expectations  
+By Tuesday January 27  
+Alex: Get TravisCI implemented, tests written for gameboard service  
+Pranay: Work on API  
+Adrian: Get all display stuff(timer, score) working and wired  
+Philip: Work with Adrian on front-end. TBD  
 
 ### Status Updates
 Friday, Jan 23  
