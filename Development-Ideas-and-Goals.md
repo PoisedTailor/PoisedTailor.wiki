@@ -18,6 +18,37 @@ MongoDB
 Front-End (Integration and Graphics): Adrian and Philip  
 Game Logic: Pranay and Alex
 
+### MVP Goals  
+Front-End  
+* Display the Game Board  
+* Display value of tile  
+* Display the score/highscore  
+* Display changing tiles  
+* Display time  
+* Accept user input to play the game  
+* User login page  
+
+Back-End  
+* User login system  
+* DB to track scores  
+
+Game Logic  
+* Create a new board  
+* User input for swapping  
+* 1 level of difficulty  
+* Operation: addition  
+* Detect matches  
+* 1-off check/possible moves  
+* Board check  
+* Keep track of score  
+* Update board  
+* Point system  
+* Timer
+* To Win: Score x number of points within y amount of time
+
+### Solo Week Expectations
+
+
 ### Status Updates
 Friday, Jan 23  
 Front-End  
