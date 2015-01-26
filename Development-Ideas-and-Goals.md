@@ -64,7 +64,7 @@ Built out most of game logic, plan to be finished or almost finished by lunchtim
 Game-Logic 
 Built out most of the necessary game logic. 
 Wishlist (for Pranay): 
-refactor to use graphs (array of arrays is turning out to be more of a headache than its worth; in    part due to neighbor and neighbor-of-neighbor recognition)
-start using react to render
++ refactor to use graphs (array of arrays is turning out to be more of a headache than its worth; in    part due to neighbor and neighbor-of-neighbor recognition)
++ start using react to render
 
 
