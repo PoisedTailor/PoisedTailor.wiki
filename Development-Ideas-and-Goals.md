@@ -60,7 +60,7 @@ Worked with React, spent time figuring out how to render page with React. Set up
 Game-Logic  
 Built out most of game logic, plan to be finished or almost finished by lunchtime. All logic is contained in one file, functions will be called to get state of the board.  Can create the board, set board, calculate for in-bounds.
 
-#Sunday, Jan 25 (Pranay)
+##Sunday, Jan 25 (Pranay)
 Game-Logic 
 Built out most of the necessary game logic. 
 Wishlist (for Pranay): 
