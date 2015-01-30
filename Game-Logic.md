@@ -19,7 +19,7 @@ Swaps two number tiles represented by tuples ([row, column]) on the board. Board
 
 **swapForce** *Board.swapForce([tuple], [tuple], [callback1], [callback2]);*  
 
-**isInBounds** *Board.isInBounds([tuple], [board]);*
+**isInBounds** *Board.isInBounds([tuple], [board]);*  
 
-**isValidSwap** *Board.isValidSwap([tuple1], [tuple2]); or
-**isValid** *Board.isValid([tuple1], [tuple2]);
+**isValidSwap** *Board.isValidSwap([tuple1], [tuple2]);* or  
+**isValid** *Board.isValid([tuple1], [tuple2]);*  
