@@ -11,13 +11,13 @@ Creates an instance of *Board*, and takes in optional parameters of *#rows*(the 
     var testboard2 = new Board(10, 5);  //creates new board with set rows and columns  
 
 **swap** *Board.swap([tuple1], [tuple2], [callback1], [callback2]);* or  
-**makeSwap** *Board.makeSwap([tuple], [tuple], [callback1], [callback2]);*
+**makeSwap** *Board.makeSwap([tuple1], [tuple2], [callback1], [callback2]);*
 
 Swaps two number tiles represented by tuples ([row, column]) on the board. Board.swap must be called with two tuples passed in to indicate the swap, but the callback functions are optional parameters. Tiles to be swapped must be neighbors and must be within the bounds of the board. Board.swap will check for valid tuples, swap the two number tiles, remove number tiles that equal the target value upon swap, and replace the removed tiles with newly generated numbers. Callbacks can be used to directly interact with the number tiles being swapped.  
 
     testboard.swap([0,0],[0,1]);        //swaps tile at [0,0] with tile at [0,1]  
 
-**swapForce** *Board.swapForce([tuple], [tuple], [callback1], [callback2]);*  
+**swapForce** *Board.swapForce([tuple1], [tuple2], [callback1], [callback2]);*  
 
 **isInBounds** *Board.isInBounds([tuple], [board]);*  
 
