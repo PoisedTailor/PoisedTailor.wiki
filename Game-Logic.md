@@ -33,4 +33,9 @@ Default values are *#rows* = 12, *#columns* = 6, *operation* = 'addition', *targ
 > Checks to make sure that the two tuples passed in are able to be swapped, in that it first calls **isInBounds** to verify that the tuple is within the bounds of the board, and then verifies that the two tuples are neighboring tuples.  
 
     testboard.isValidSwap([0,0],[0,1]);   //returns true
-    testboard2.isValidSwap([0,0],[0,2]);  //returns false
+    testboard2.isValidSwap([0,0],[0,2]);  //returns false  
+
+**operatesToTarget** *Board.operatesToTarget(tuple1, tuple2, target, operation, board);* or
+**operates** *Board.operates(tuple1, tuple2, [target], [operation], [board]);*  
+
+> 
