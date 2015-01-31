@@ -18,8 +18,6 @@ Default values are *#rows* = 12, *#columns* = 6, *operation* = 'addition', *targ
 
     testboard.swap([0,0],[0,1]);          //swaps tile at [0,0] with tile at [0,1]  
 
-**swapForce** *Board.swapForce(tuple1, tuple2, [callback1], [callback2]);*  
-
 **isInBounds** *Board.isInBounds(tuple, [board]);*  
 
 > Checks to make sure that the tuple passed in is within the bounds of the board. Called by **isValidSwap/isValid** as verification.  
