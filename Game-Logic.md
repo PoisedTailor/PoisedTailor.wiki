@@ -18,6 +18,14 @@ Default values are *#rows* = 12, *#columns* = 6, *operation* = 'addition', *targ
 
     testboard.swap([0,0],[0,1]);          //swaps tile at [0,0] with tile at [0,1]  
 
+**isValidSwap** *Board.isValidSwap(tuple1, tuple2);* or  
+**isValid** *Board.isValid(tuple1, tuple2);*  
+
+> Checks to make sure that the two tuples passed in are able to be swapped, in that it first calls **isInBounds** to verify that the tuple is within the bounds of the board, verifies that the two tuples are neighboring tuples, and then calls **operatesToTarget/operates** to check for a match on target.  
+
+    testboard.isValidSwap([0,0],[0,1]);   //returns true
+    testboard2.isValidSwap([0,0],[0,2]);  //returns false  
+
 **isInBounds** *Board.isInBounds(tuple, [board]);*  
 
 > Checks to make sure that the tuple passed in is within the bounds of the board. Called by **isValidSwap/isValid** as verification.  
@@ -25,15 +33,7 @@ Default values are *#rows* = 12, *#columns* = 6, *operation* = 'addition', *targ
     testboard.isInBounds([0,0]);          //returns true
     testboard2.isInBounds([12,8]);        //returns false
 
-**isValidSwap** *Board.isValidSwap(tuple1, tuple2);* or  
-**isValid** *Board.isValid(tuple1, tuple2);*  
-
-> Checks to make sure that the two tuples passed in are able to be swapped, in that it first calls **isInBounds** to verify that the tuple is within the bounds of the board, and then verifies that the two tuples are neighboring tuples.  
-
-    testboard.isValidSwap([0,0],[0,1]);   //returns true
-    testboard2.isValidSwap([0,0],[0,2]);  //returns false  
-
-**operatesToTarget** *Board.operatesToTarget(tuple1, tuple2, target, operation, board);* or
+**operatesToTarget** *Board.operatesToTarget(tuple1, tuple2, [target], [operation], [board]);* or  
 **operates** *Board.operates(tuple1, tuple2, [target], [operation], [board]);*  
 
-> 
+> Checks to make sure that that a match on target exists upon swapping of the two tuples. Called by **isValidSwap/isValid** as verification.  
