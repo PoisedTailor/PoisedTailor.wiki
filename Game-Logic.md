@@ -37,3 +37,5 @@ Default values are *#rows* = 12, *#columns* = 6, *operation* = 'addition', *targ
 **operates** *Board.operates(tuple1, tuple2, [target], [operation], [board]);*  
 
 > Checks to make sure that that a match on target exists upon swapping of the two tuples. Called by **isValidSwap/isValid** as verification.  
+
+    testboard.operates([0,0],[0,1])       //returns true if swap leads to match on target  
