@@ -18,6 +18,13 @@ Default values are *#rows* = 12, *#columns* = 6, *operation* = 'addition', *targ
 
     testboard.swap([0,0],[0,1]);          //swaps tile at [0,0] with tile at [0,1]  
 
+**get** *Board.get(attribute);*  
+
+> Takes a string or array as a parameter and returns that property from the board object.  
+
+    testboard.get('board');               //returns the board of number values
+
+
 **isValidSwap** *Board.isValidSwap(tuple1, tuple2);* or  
 **isValid** *Board.isValid(tuple1, tuple2);*  
 
